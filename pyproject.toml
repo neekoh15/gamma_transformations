@@ -1,0 +1,34 @@
+[project]
+name = "sharpening-de-vectores"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=4.4.1",
+    "hf-xet>=1.2.0",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "tqdm>=4.67.1",
+    "transformers>=4.57.3",
+    "contourpy==1.3.3",
+    "torch",
+    "torchvision",
+    "torchaudio",
+    "matplotlib",
+    "seaborn",
+    "sentencepiece>=0.2.1",
+    "protobuf>=6.33.2",
+]
+
+# Definimos el repositorio extra de PyTorch
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"  # Ojo: verifica que esta URL exista en tu navegador.
+explicit = true
+
+# Le decimos a UV que estas 3 librerias vienen de ESE repositorio, no de PyPI
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+torchvision = { index = "pytorch-cu130" }
+torchaudio = { index = "pytorch-cu130" }

@@ -1,0 +1,5 @@
+Dataset,Model,Vanilla_P@1,Best_Gamma,Best_P@1,Gain_Pct
+timm/oxford-iiit-pet,CLIP-ViT-B/32,0.7937,0.5653,0.8133,2.47
+timm/oxford-iiit-pet,DINOv2-Base,0.9523,0.4878,0.9553,0.31
+timm/oxford-iiit-pet,ResNet-50,0.9122,0.798,0.9152,0.33
+timm/oxford-iiit-pet,SigLIP-Base,0.9174,0.6816,0.921,0.39
